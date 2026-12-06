@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: © 2025 VEXXHOST, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2023.2@sha256:b67aaf47ea78593172b4cfd457e0028425f9fa75c7e91bb4315cf30a00335ad4 AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2023.2@sha256:7959b56b8b4f467261406e35b6df1dfb1f4b721ac11791ba6809b623b43d8498 AS build
 ARG CINDER_VERSION=23.5.0+a8e.0.9
 RUN <<EOF bash -xe
 uv pip install \
@@ -19,7 +19,7 @@ ADD --chmod=644 \
     https://github.com/storpool/storpool-openstack-integration/raw/master/drivers/os_brick/openstack/bobcat/storpool.py \
     /var/lib/openstack/lib/python3.10/site-packages/os_brick/initiator/connectors/storpool.py
 
-FROM ghcr.io/vexxhost/python-base:2023.2@sha256:909f484ee8e3c816f5196c6b192bc77be88610266e0b29ed73d93bc83eb05450
+FROM ghcr.io/vexxhost/python-base:2023.2@sha256:a500e385748add305629150fbb0fd0570032f72f35111768be81895b4095ee37
 RUN \
     groupadd -g 42424 cinder && \
     useradd -u 42424 -g 42424 -M -d /var/lib/cinder -s /usr/sbin/nologin -c "Cinder User" cinder && \
