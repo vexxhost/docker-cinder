@@ -20,7 +20,7 @@ jobs:
       - uses: vexxhost/docker-atmosphere/.github/actions/checkout@476594ce80570ebdcfc741e272d94543ff8422fa # main
         with:
           repository: openstack/cinder
-          ref: cea11b1085b967c191752c1410cc0b6c54cc10ea # stable/2025.2
+          ref: 1969502dde40f8936c291f2eacb1af2bc3b1620c # stable/2025.2
 
       - uses: vexxhost/docker-atmosphere/.github/actions/build-image@476594ce80570ebdcfc741e272d94543ff8422fa # main
         with:
