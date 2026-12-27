@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: © 2025 VEXXHOST, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-FROM ghcr.io/vexxhost/openstack-venv-builder:2023.2@sha256:7a118e2d5647ea868c2238a880aba9d415699025290daa66ea102b004c276b38 AS build
+FROM ghcr.io/vexxhost/openstack-venv-builder:2023.2@sha256:1e2407dcf4d1a6c395a4f4e0e1f905717835cad0dac5cc42d445da5368b25839 AS build
 ARG CINDER_VERSION=23.5.0+a8e.0.9
 RUN <<EOF bash -xe
 uv pip install \
